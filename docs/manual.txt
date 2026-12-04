@@ -1,0 +1,40 @@
+# Intro
+Black Cat is a tube saturator and a six band tube EQ in one plugin, made by Studio 87. The Tube page runs a pentode stage and a triode stage in series with an optional parallel 12AX7 circuit. The EQ page has three boost bands that go through a tube stage and three clean cut bands, plus a high-pass and a low-pass. The two modules can run in either order and each one can be switched off with its LED.
+
+It is an original design. It is inspired by the idea of a tube saturator followed by a tube EQ, and it does not copy any other product's code, name, layout or presets.
+
+Black Cat is free and open source (AGPL-3.0-or-later). It collects nothing and makes no network calls.
+
+# Quick start
+- Insert Black Cat on a track, a bus or the master.
+- Turn Pentode and Triode up until the sound gets the thickness you want. Output level is matched automatically, so louder never fools you.
+- Use Density to push both tubes together, and Air for sparkle above 10 kHz.
+- Switch Saturation on for the parallel 12AX7 grit. Alt Tube A is smoother, B is more aggressive. Sat Frequency picks where the grit is made.
+- On the EQ page, drag the dots on the curve or turn the knobs. B bands boost through the tube stage, C bands cut cleanly.
+- E-SAT adds the tube color of the EQ even when all band gains are flat.
+- Grab any empty part of a module (title, subtitle, panel edge, labels) and drag it to the other side to swap the order.
+- Stereo Turbo widens the sound by delaying the right channel up to 12 ms. Read the verdict under it: it tells you whether the sound still holds up in mono.
+- Mid/Side mode: Mid and Side set the level of the centre and of the wide part, and Bass makes everything below that frequency mono.
+
+# Recommendations
+- Warm master: Pentode 3, Triode 5, Density 25, Air 25, B1 at 80 Hz +2 dB. Start from the Warm Master preset.
+- Aggressive: Pentode 7 or more, Density above 50, Saturation on with Alt Tube B, B1 at 55 Hz boosted for weight. See Hard Kick Bus.
+- Smooth and silky: keep Saturation off, Pentode low, Triode higher, Calibration on Normal or Bright, a little Air.
+- 2X range gives 16 dB per band with more intense saturation. Use it when you want the EQ itself to be the effect.
+- Mono check: with Stereo Turbo above about 3 ms, listen in mono. Above about 7 ms the verdict warns of a phase risk.
+- All numbers here are starting points that were set from measurements, not tuned by ear. Trust your ears and adjust.
+
+# Under the hood
+- Oversampling: the Tube module runs at 4x at 44.1 and 48 kHz, 2x at 96 kHz and 1x at 192 kHz. The EQ runs at 2x up to 96 kHz. The filters are linear phase half-band filters, so the latency is a whole number of samples.
+- Latency: 72 samples at 44.1 and 48 kHz, 66 samples at 96 kHz and 0 at 192 kHz, reported to the host so it can compensate. Measured with the offline test suite.
+- Smoothing: every knob is smoothed with a short one-pole filter (about 6 ms) and the controls update every 32 samples, so moving a knob does not click. Mode and order switches fade out and in over about 8 ms.
+- Aliasing: the saturators use antiderivative anti-aliasing (ADAA tanh) on top of the oversampling. Measured on a 9 kHz sine, the energy that is not a harmonic stays below minus 100 dB under 16 kHz at default and driven settings, minus 81 dB at hard settings and minus 58 dB at maximum settings.
+- Level match: a slow closed loop RMS match keeps the output level equal to the input level when you turn the drive up. Turn the Output knob if you want it louder.
+- Bypass: a module that is switched off, and a module with every drive and band at neutral, passes the signal through the exact same delay, so switching is click free and bit exact.
+- Mid/Side: the mid and side signals are processed on their own channels. Bass Mono high-passes the side signal at the chosen frequency.
+- CPU: about 8.5 percent of one core for ten seconds of stereo at 48 kHz with every module working hard, measured with the offline test build on the build machine. Your machine will differ.
+- Presets are small text files in the presets folder listed under Install. They hold every knob and switch except the module LEDs, channel mode and order.
+- Not yet done: listening tests on real material by the author, and tests on real Macs and in real Flatpak DAWs.
+
+# Install
+Everything installs offline. See INSTALL.txt in the zip for step by step instructions per system, and for how to remove it. The uninstaller removes everything it installed and asks before touching your presets.

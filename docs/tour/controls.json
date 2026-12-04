@@ -1,0 +1,594 @@
+{
+ "panels": {
+  "tube": [
+   {
+    "n": 1,
+    "name": "Pentode",
+    "range": "0 to 10, default 4",
+    "tip": "Pentode stage: odd harmonics, tight bite and edge. Turn up for aggression",
+    "rect": [
+     104,
+     229,
+     52,
+     52
+    ]
+   },
+   {
+    "n": 2,
+    "name": "Triode",
+    "range": "0 to 10, default 3",
+    "tip": "Triode stage: even harmonics, warm and round. Turn up for thickness",
+    "rect": [
+     253,
+     229,
+     52,
+     52
+    ]
+   },
+   {
+    "n": 3,
+    "name": "Saturation",
+    "range": "0 to 10, default 0",
+    "tip": "Parallel 12AX7 circuit: fizzy grit on top of the sound. Needs Saturation On. Alt Tube A or B changes its flavour",
+    "rect": [
+     402,
+     229,
+     52,
+     52
+    ]
+   },
+   {
+    "n": 4,
+    "name": "Input",
+    "range": "-12 to 12 dB, default 0 dB",
+    "tip": "Input gain into the input transformer and the pentode stage",
+    "rect": [
+     70,
+     317,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 5,
+    "name": "Density",
+    "range": "0 to 100%, default 30%",
+    "tip": "Pushes both tubes together: more girth, same balance and same output level",
+    "rect": [
+     163.5,
+     317,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 6,
+    "name": "Air",
+    "range": "0 to 100%, default 20%",
+    "tip": "High frequency sparkle and sweetness above 10 kHz",
+    "rect": [
+     257,
+     317,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 7,
+    "name": "Mix",
+    "range": "0 to 100%, default 100%",
+    "tip": "Wet and dry balance for parallel processing",
+    "rect": [
+     350.5,
+     317,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 8,
+    "name": "Output",
+    "range": "-12 to 12 dB, default 0 dB",
+    "tip": "Output level after the output transformer",
+    "rect": [
+     444,
+     317,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 35,
+    "name": "Calibration",
+    "range": "choice: Dark, Normal, Bright (default Normal)",
+    "tip": "Emulates the internal trim of the hardware: changes the high frequency response",
+    "rect": [
+     59,
+     398,
+     190,
+     26
+    ]
+   },
+   {
+    "n": 36,
+    "name": "Saturation",
+    "range": "choice: Off, On (default Off)",
+    "tip": "Brings the parallel 12AX7 saturation circuit in or out",
+    "rect": [
+     259,
+     398,
+     100,
+     26
+    ]
+   },
+   {
+    "n": 37,
+    "name": "Alt Tube",
+    "range": "choice: A, B (default A)",
+    "tip": "Two modeled 12AX7 tubes: A is smoother, B is more aggressive",
+    "rect": [
+     369,
+     398,
+     80,
+     26
+    ]
+   },
+   {
+    "n": 38,
+    "name": "Sat Frequency",
+    "range": "choice: Low, Mid, High (default Mid)",
+    "tip": "Which part of the spectrum the saturation harmonics are generated from",
+    "rect": [
+     59,
+     446,
+     190,
+     26
+    ]
+   },
+   {
+    "n": 42,
+    "name": "LED",
+    "range": "switch",
+    "tip": "Turns the Tube module on or off.",
+    "rect": [
+     87,
+     78,
+     18,
+     18
+    ]
+   }
+  ],
+  "mid": [
+   {
+    "n": 9,
+    "name": "Mid",
+    "range": "-12 to 12 dB, default 0 dB",
+    "tip": "Mid level in Mid/Side mode, after both modules. The mid is the centre: vocals, kick, bass",
+    "rect": [
+     535,
+     238,
+     38,
+     38
+    ]
+   },
+   {
+    "n": 10,
+    "name": "Side",
+    "range": "-12 to 12 dB, default 0 dB",
+    "tip": "Side level in Mid/Side mode, after both modules. The side is what is wide: pads, stereo FX, room. Up makes the sound wider",
+    "rect": [
+     583,
+     238,
+     38,
+     38
+    ]
+   },
+   {
+    "n": 11,
+    "name": "Bass",
+    "range": "20 to 300Hz, default 20Hz",
+    "tip": "Bass Mono in Mid/Side mode: everything below this frequency is made mono. At 20 Hz it is off. 120 Hz is a common club value",
+    "rect": [
+     631,
+     238,
+     38,
+     38
+    ]
+   },
+   {
+    "n": 12,
+    "name": "Stereo Turbo",
+    "range": "0 to 12 ms, default 0 ms",
+    "tip": "Stereo Turbo: makes the sound wider. It delays the right channel by up to 12 ms, after both modules. 0 is off. The verdict below tells you if it still holds up in mono",
+    "rect": [
+     576,
+     317,
+     52,
+     52
+    ]
+   },
+   {
+    "n": 39,
+    "name": "Channel Mode",
+    "range": "choice: Mono, Stereo, M/S, Dual (default Stereo)",
+    "tip": "Channel mode for the whole plugin: Mono, Stereo, Mid/Side or Dual Mono (left and right processed on their own)",
+    "rect": [
+     529,
+     90,
+     146,
+     26
+    ]
+   },
+   {
+    "n": 45,
+    "name": "Signal order",
+    "range": "switch",
+    "tip": "Shows which module comes first. Drag a module to the other side to swap.",
+    "rect": [
+     529,
+     141,
+     146,
+     24
+    ]
+   }
+  ],
+  "eq": [
+   {
+    "n": 13,
+    "name": "B1 Gain",
+    "range": "0 to 8 dB, default 3 dB",
+    "tip": "Boost of this band, passed through the tube stage (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     717,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 14,
+    "name": "B1 Freq",
+    "range": "20 to 20000 Hz, default 60 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     719,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 15,
+    "name": "B1 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     722,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 16,
+    "name": "B2 Gain",
+    "range": "0 to 8 dB, default 2 dB",
+    "tip": "Boost of this band, passed through the tube stage (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     791,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 17,
+    "name": "B2 Freq",
+    "range": "20 to 20000 Hz, default 1000 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     793,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 18,
+    "name": "B2 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     796,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 19,
+    "name": "B3 Gain",
+    "range": "0 to 8 dB, default 3 dB",
+    "tip": "Boost of this band, passed through the tube stage (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     865,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 20,
+    "name": "B3 Freq",
+    "range": "20 to 20000 Hz, default 8000 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     867,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 21,
+    "name": "B3 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     870,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 22,
+    "name": "C1 Gain",
+    "range": "-8 to 0 dB, default -2 dB",
+    "tip": "Cut of this band, clean solid state (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     939,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 23,
+    "name": "C1 Freq",
+    "range": "20 to 20000 Hz, default 120 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     941,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 24,
+    "name": "C1 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     944,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 25,
+    "name": "C2 Gain",
+    "range": "-8 to 0 dB, default -2 dB",
+    "tip": "Cut of this band, clean solid state (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     1013,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 26,
+    "name": "C2 Freq",
+    "range": "20 to 20000 Hz, default 2500 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     1015,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 27,
+    "name": "C2 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     1018,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 28,
+    "name": "C3 Gain",
+    "range": "-8 to 0 dB, default -1 dB",
+    "tip": "Cut of this band, clean solid state (range 8 dB, 16 dB with 2X)",
+    "rect": [
+     1087,
+     354,
+     46,
+     46
+    ]
+   },
+   {
+    "n": 29,
+    "name": "C3 Freq",
+    "range": "20 to 20000 Hz, default 12000 Hz",
+    "tip": "Centre frequency of this band. You can also drag its node on the curve",
+    "rect": [
+     1089,
+     430,
+     42,
+     42
+    ]
+   },
+   {
+    "n": 30,
+    "name": "C3 Q",
+    "range": "0.3 to 3, default 1",
+    "tip": "Bandwidth: higher is narrower",
+    "rect": [
+     1092,
+     502,
+     36,
+     36
+    ]
+   },
+   {
+    "n": 31,
+    "name": "Hp",
+    "range": "20 to 400Hz, default 20Hz",
+    "tip": "High-pass filter frequency. At 20 Hz it is off",
+    "rect": [
+     716,
+     574,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 32,
+    "name": "Lp",
+    "range": "2000 to 20000Hz, default 20000Hz",
+    "tip": "Low-pass filter frequency. At 20 kHz it is off",
+    "rect": [
+     786,
+     574,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 33,
+    "name": "E-Sat",
+    "range": "0 to 10, default 0",
+    "tip": "Tube color of the EQ. The three boost bands run through a tube stage that adds harmonics. Above 0 the EQ colors the sound even when all band gains are flat",
+    "rect": [
+     856,
+     574,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 34,
+    "name": "Eq Out",
+    "range": "-12 to 12 dB, default 0 dB",
+    "tip": "EQ output level",
+    "rect": [
+     926,
+     574,
+     44,
+     44
+    ]
+   },
+   {
+    "n": 40,
+    "name": "Range",
+    "range": "choice: 1X, 2X (default 1X)",
+    "tip": "2X extends every band to 16 dB of boost or cut, with more intense saturation",
+    "rect": [
+     995,
+     575,
+     150,
+     26
+    ]
+   },
+   {
+    "n": 41,
+    "name": "Routing",
+    "range": "choice: Series, Parallel (default Series)",
+    "tip": "Bands run one after another, or side by side",
+    "rect": [
+     995,
+     604,
+     150,
+     26
+    ]
+   },
+   {
+    "n": 43,
+    "name": "LED",
+    "range": "switch",
+    "tip": "Turns the EQ module on or off.",
+    "rect": [
+     733,
+     78,
+     18,
+     18
+    ]
+   },
+   {
+    "n": 44,
+    "name": "Band LEDs and names",
+    "range": "switch",
+    "tip": "Each band has an LED to switch it and a name to select its node on the curve.",
+    "rect": [
+     723.9,
+     322.5,
+     11,
+     11
+    ]
+   }
+  ]
+ },
+ "displays": [
+  {
+   "letter": "A",
+   "where": "tube",
+   "name": "Transfer and harmonics",
+   "rect": [
+    59,
+    480,
+    440,
+    170
+   ],
+   "text": "Left: how loud the tube stage sounds for each input level, from quiet at the left to loud at the right. The dashed line is a straight wire; the dot marks the working point at -12 dB. Right: the strength of harmonics 2 to 9 compared with the main note, orange for even (warm) and amber for odd (bite)."
+  },
+  {
+   "letter": "B",
+   "where": "eq",
+   "name": "EQ curve",
+   "rect": [
+    705,
+    109,
+    440,
+    200
+   ],
+   "text": "The combined response of all six bands, with HP and LP. Dots are the bands: B dots boost through the tube stage, C dots cut cleanly. Drag a dot to move a band, double click to reset it."
+  },
+  {
+   "letter": "C",
+   "where": "mid",
+   "name": "In and out meters",
+   "rect": [
+    529,
+    421,
+    72,
+    180
+   ],
+   "text": "Peak level before and after the plugin, in dB. Blue is safe, purple is hot, pink is over 0 dB. The thin marker holds the recent peak. The line under each meter shows the channel mode."
+  }
+ ],
+ "presets": [
+  "Init",
+  "Warm Master",
+  "Hard Kick Bus",
+  "Open Air"
+ ]
+}

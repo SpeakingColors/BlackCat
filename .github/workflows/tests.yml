@@ -1,0 +1,18 @@
+# DSP core tests (no JUCE): sanitizers, mutation-style checks, alias audit, level match, click and switch tests.
+name: tests
+on:
+  push:
+    branches: [main]
+    paths: ['include/**', 'tests/**', '.github/workflows/tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: sh tests/run.sh

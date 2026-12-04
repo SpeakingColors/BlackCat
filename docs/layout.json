@@ -1,0 +1,1581 @@
+{
+ "win": [
+  1204,
+  720
+ ],
+ "knobs": [
+  {
+   "key": "pent",
+   "r": [
+    93,
+    216,
+    74,
+    80
+   ],
+   "dial": [
+    104,
+    229,
+    52,
+    52
+   ],
+   "lb": [
+    103.1,
+    216,
+    53.8,
+    11
+   ],
+   "rd": [
+    120.1,
+    283,
+    19.9,
+    13
+   ],
+   "tip": "Pentode stage: odd harmonics, tight bite and edge. Turn up for aggression",
+   "label": "PENTODE"
+  },
+  {
+   "key": "tri",
+   "r": [
+    242,
+    216,
+    74,
+    80
+   ],
+   "dial": [
+    253,
+    229,
+    52,
+    52
+   ],
+   "lb": [
+    257.7,
+    216,
+    42.6,
+    11
+   ],
+   "rd": [
+    269.1,
+    283,
+    19.9,
+    13
+   ],
+   "tip": "Triode stage: even harmonics, warm and round. Turn up for thickness",
+   "label": "TRIODE"
+  },
+  {
+   "key": "sat",
+   "r": [
+    391,
+    216,
+    74,
+    80
+   ],
+   "dial": [
+    402,
+    229,
+    52,
+    52
+   ],
+   "lb": [
+    392,
+    216,
+    72.1,
+    11
+   ],
+   "rd": [
+    418.1,
+    283,
+    19.9,
+    13
+   ],
+   "tip": "Parallel 12AX7 circuit: fizzy grit on top of the sound. Needs Saturation On. Alt Tube A or B changes its flavour",
+   "label": "SATURATION"
+  },
+  {
+   "key": "inG",
+   "r": [
+    59,
+    304,
+    66,
+    72
+   ],
+   "dial": [
+    70,
+    317,
+    44,
+    44
+   ],
+   "lb": [
+    75,
+    304,
+    34,
+    11
+   ],
+   "rd": [
+    72.1,
+    363,
+    39.7,
+    13
+   ],
+   "tip": "Input gain into the input transformer and the pentode stage",
+   "label": "INPUT"
+  },
+  {
+   "key": "dens",
+   "r": [
+    152.5,
+    304,
+    66,
+    72
+   ],
+   "dial": [
+    163.5,
+    317,
+    44,
+    44
+   ],
+   "lb": [
+    161,
+    304,
+    49,
+    11
+   ],
+   "rd": [
+    175.6,
+    363,
+    19.9,
+    13
+   ],
+   "tip": "Pushes both tubes together: more girth, same balance and same output level",
+   "label": "DENSITY"
+  },
+  {
+   "key": "air",
+   "r": [
+    246,
+    304,
+    66,
+    72
+   ],
+   "dial": [
+    257,
+    317,
+    44,
+    44
+   ],
+   "lb": [
+    269.2,
+    304,
+    19.6,
+    11
+   ],
+   "rd": [
+    269.1,
+    363,
+    19.9,
+    13
+   ],
+   "tip": "High frequency sparkle and sweetness above 10 kHz",
+   "label": "AIR"
+  },
+  {
+   "key": "mix",
+   "r": [
+    339.5,
+    304,
+    66,
+    72
+   ],
+   "dial": [
+    350.5,
+    317,
+    44,
+    44
+   ],
+   "lb": [
+    362.4,
+    304,
+    20.2,
+    11
+   ],
+   "rd": [
+    359.2,
+    363,
+    26.5,
+    13
+   ],
+   "tip": "Wet and dry balance for parallel processing",
+   "label": "MIX"
+  },
+  {
+   "key": "out",
+   "r": [
+    433,
+    304,
+    66,
+    72
+   ],
+   "dial": [
+    444,
+    317,
+    44,
+    44
+   ],
+   "lb": [
+    443,
+    304,
+    45.9,
+    11
+   ],
+   "rd": [
+    446.1,
+    363,
+    39.8,
+    13
+   ],
+   "tip": "Output level after the output transformer",
+   "label": "OUTPUT"
+  },
+  {
+   "key": "mid",
+   "r": [
+    530,
+    225,
+    48,
+    66
+   ],
+   "dial": [
+    535,
+    238,
+    38,
+    38
+   ],
+   "lb": [
+    543.6,
+    225,
+    20.7,
+    11
+   ],
+   "rd": [
+    534.1,
+    278,
+    39.8,
+    13
+   ],
+   "tip": "Mid level in Mid/Side mode, after both modules. The mid is the centre: vocals, kick, bass",
+   "label": "MID"
+  },
+  {
+   "key": "side",
+   "r": [
+    578,
+    225,
+    48,
+    66
+   ],
+   "dial": [
+    583,
+    238,
+    38,
+    38
+   ],
+   "lb": [
+    588.7,
+    225,
+    26.5,
+    11
+   ],
+   "rd": [
+    582.1,
+    278,
+    39.7,
+    13
+   ],
+   "tip": "Side level in Mid/Side mode, after both modules. The side is what is wide: pads, stereo FX, room. Up makes the sound wider",
+   "label": "SIDE"
+  },
+  {
+   "key": "bass",
+   "r": [
+    626,
+    225,
+    48,
+    66
+   ],
+   "dial": [
+    631,
+    238,
+    38,
+    38
+   ],
+   "lb": [
+    634.5,
+    225,
+    31,
+    11
+   ],
+   "rd": [
+    633.4,
+    278,
+    33.1,
+    13
+   ],
+   "tip": "Bass Mono in Mid/Side mode: everything below this frequency is made mono. At 20 Hz it is off. 120 Hz is a common club value",
+   "label": "BASS"
+  },
+  {
+   "key": "turbo",
+   "r": [
+    565,
+    304,
+    74,
+    80
+   ],
+   "dial": [
+    576,
+    317,
+    52,
+    52
+   ],
+   "lb": [
+    557.5,
+    304,
+    89.1,
+    11
+   ],
+   "rd": [
+    582.1,
+    371,
+    39.7,
+    13
+   ],
+   "tip": "Stereo Turbo: makes the sound wider. It delays the right channel by up to 12 ms, after both modules. 0 is off. The verdict below tells you if it still holds up in mono",
+   "label": "STEREO TURBO"
+  },
+  {
+   "key": "b1g",
+   "r": [
+    706,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    717,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    725.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    720.1,
+    402,
+    39.7,
+    13
+   ],
+   "tip": "Boost of this band, passed through the tube stage",
+   "label": "GAIN"
+  },
+  {
+   "key": "b1f",
+   "r": [
+    708,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    719,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    724.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    723.4,
+    474,
+    33.1,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "b1q",
+   "r": [
+    711,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    722,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    735.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    726.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "b2g",
+   "r": [
+    780,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    791,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    799.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    794.1,
+    402,
+    39.8,
+    13
+   ],
+   "tip": "Boost of this band, passed through the tube stage",
+   "label": "GAIN"
+  },
+  {
+   "key": "b2f",
+   "r": [
+    782,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    793,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    798.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    787.5,
+    474,
+    53,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "b2q",
+   "r": [
+    785,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    796,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    809.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    800.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "b3g",
+   "r": [
+    854,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    865,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    873.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    868.1,
+    402,
+    39.8,
+    13
+   ],
+   "tip": "Boost of this band, passed through the tube stage",
+   "label": "GAIN"
+  },
+  {
+   "key": "b3f",
+   "r": [
+    856,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    867,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    872.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    861.5,
+    474,
+    53,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "b3q",
+   "r": [
+    859,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    870,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    883.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    874.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "c1g",
+   "r": [
+    928,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    939,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    947.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    938.8,
+    402,
+    46.4,
+    13
+   ],
+   "tip": "Cut of this band, clean solid state",
+   "label": "GAIN"
+  },
+  {
+   "key": "c1f",
+   "r": [
+    930,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    941,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    946.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    942.1,
+    474,
+    39.8,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "c1q",
+   "r": [
+    933,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    944,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    957.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    948.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "c2g",
+   "r": [
+    1002,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    1013,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    1021.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    1012.8,
+    402,
+    46.4,
+    13
+   ],
+   "tip": "Cut of this band, clean solid state",
+   "label": "GAIN"
+  },
+  {
+   "key": "c2f",
+   "r": [
+    1004,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    1015,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    1020.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    1009.5,
+    474,
+    53,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "c2q",
+   "r": [
+    1007,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    1018,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    1031.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    1022.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "c3g",
+   "r": [
+    1076,
+    341,
+    68,
+    74
+   ],
+   "dial": [
+    1087,
+    354,
+    46,
+    46
+   ],
+   "lb": [
+    1095.9,
+    341,
+    28.2,
+    11
+   ],
+   "rd": [
+    1086.8,
+    402,
+    46.4,
+    13
+   ],
+   "tip": "Cut of this band, clean solid state",
+   "label": "GAIN"
+  },
+  {
+   "key": "c3f",
+   "r": [
+    1078,
+    417,
+    64,
+    70
+   ],
+   "dial": [
+    1089,
+    430,
+    42,
+    42
+   ],
+   "lb": [
+    1094.5,
+    417,
+    31,
+    11
+   ],
+   "rd": [
+    1083.5,
+    474,
+    53,
+    13
+   ],
+   "tip": "Centre frequency of this band. You can also drag its node on the curve",
+   "label": "FREQ"
+  },
+  {
+   "key": "c3q",
+   "r": [
+    1081,
+    489,
+    58,
+    64
+   ],
+   "dial": [
+    1092,
+    502,
+    36,
+    36
+   ],
+   "lb": [
+    1105.7,
+    489,
+    8.6,
+    11
+   ],
+   "rd": [
+    1096.7,
+    540,
+    26.5,
+    13
+   ],
+   "tip": "Bandwidth: higher is narrower",
+   "label": "Q"
+  },
+  {
+   "key": "hp",
+   "r": [
+    705,
+    561,
+    66,
+    72
+   ],
+   "dial": [
+    716,
+    574,
+    44,
+    44
+   ],
+   "lb": [
+    730.2,
+    561,
+    15.5,
+    11
+   ],
+   "rd": [
+    721.4,
+    620,
+    33.1,
+    13
+   ],
+   "tip": "High-pass filter frequency. At 20 Hz it is off",
+   "label": "HP"
+  },
+  {
+   "key": "lp",
+   "r": [
+    775,
+    561,
+    66,
+    72
+   ],
+   "dial": [
+    786,
+    574,
+    44,
+    44
+   ],
+   "lb": [
+    800.8,
+    561,
+    14.4,
+    11
+   ],
+   "rd": [
+    781.5,
+    620,
+    53,
+    13
+   ],
+   "tip": "Low-pass filter frequency. At 20 kHz it is off",
+   "label": "LP"
+  },
+  {
+   "key": "esat",
+   "r": [
+    845,
+    561,
+    66,
+    72
+   ],
+   "dial": [
+    856,
+    574,
+    44,
+    44
+   ],
+   "lb": [
+    861.4,
+    561,
+    33.3,
+    11
+   ],
+   "rd": [
+    868.1,
+    620,
+    19.9,
+    13
+   ],
+   "tip": "Tube color of the EQ. The three boost bands run through a tube stage that adds harmonics. Above 0 the EQ colors the sound even when all band gains are flat",
+   "label": "E-SAT"
+  },
+  {
+   "key": "eout",
+   "r": [
+    915,
+    561,
+    66,
+    72
+   ],
+   "dial": [
+    926,
+    574,
+    44,
+    44
+   ],
+   "lb": [
+    926.4,
+    561,
+    43.1,
+    11
+   ],
+   "rd": [
+    928.1,
+    620,
+    39.8,
+    13
+   ],
+   "tip": "EQ output level",
+   "label": "EQ OUT"
+  }
+ ],
+ "segs": [
+  {
+   "key": "cal",
+   "r": [
+    59,
+    398,
+    190,
+    26
+   ],
+   "tip": "Emulates the internal trim of the hardware: changes the high frequency response",
+   "labels": [
+    "Dark",
+    "Normal",
+    "Bright"
+   ]
+  },
+  {
+   "key": "satOn",
+   "r": [
+    259,
+    398,
+    100,
+    26
+   ],
+   "tip": "Brings the parallel 12AX7 saturation circuit in or out",
+   "labels": [
+    "Off",
+    "On"
+   ]
+  },
+  {
+   "key": "alt",
+   "r": [
+    369,
+    398,
+    80,
+    26
+   ],
+   "tip": "Two modeled 12AX7 tubes: A is smoother, B is more aggressive",
+   "labels": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "key": "satF",
+   "r": [
+    59,
+    446,
+    190,
+    26
+   ],
+   "tip": "Which part of the spectrum the saturation harmonics are generated from",
+   "labels": [
+    "Low",
+    "Mid",
+    "High"
+   ]
+  },
+  {
+   "key": "mode",
+   "r": [
+    529,
+    90,
+    146,
+    26
+   ],
+   "tip": "Channel mode for the whole plugin: Mono, Stereo, Mid/Side or Dual Mono (left and right processed on their own)",
+   "labels": [
+    "Mono",
+    "Stereo",
+    "M/S",
+    "Dual"
+   ]
+  },
+  {
+   "key": "x2",
+   "r": [
+    995,
+    575,
+    150,
+    26
+   ],
+   "tip": "2X extends every band to 16 dB of boost or cut, with more intense saturation",
+   "labels": [
+    "1X",
+    "2X"
+   ]
+  },
+  {
+   "key": "par",
+   "r": [
+    995,
+    604,
+    150,
+    26
+   ],
+   "tip": "Bands run one after another, or side by side",
+   "labels": [
+    "Series",
+    "Parallel"
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "t": "CALIBRATION",
+   "r": [
+    59,
+    384,
+    190,
+    11
+   ]
+  },
+  {
+   "t": "SATURATION",
+   "r": [
+    259,
+    384,
+    100,
+    11
+   ]
+  },
+  {
+   "t": "ALT TUBE",
+   "r": [
+    369,
+    384,
+    80,
+    11
+   ]
+  },
+  {
+   "t": "SAT FREQUENCY",
+   "r": [
+    59,
+    432,
+    440,
+    11
+   ]
+  },
+  {
+   "t": "CHANNEL MODE",
+   "r": [
+    554,
+    73,
+    95.9,
+    11
+   ]
+  },
+  {
+   "t": "SIGNAL ORDER",
+   "r": [
+    556.5,
+    124,
+    90.9,
+    11
+   ]
+  },
+  {
+   "t": "MID / SIDE",
+   "r": [
+    571,
+    208,
+    62,
+    11
+   ]
+  },
+  {
+   "t": "RANGE / ROUTING",
+   "r": [
+    995,
+    561,
+    150,
+    11
+   ]
+  }
+ ],
+ "mods": {},
+ "misc": {
+  "#mTube": [
+   48,
+   62,
+   462,
+   624
+  ],
+  "#mEq": [
+   694,
+   62,
+   462,
+   624
+  ],
+  "#mid": [
+   522,
+   62,
+   160,
+   624
+  ],
+  "#tscope": [
+   59,
+   480,
+   440,
+   170
+  ],
+  "#escope": [
+   705,
+   109,
+   440,
+   200
+  ],
+  "#mIn": [
+   529,
+   421,
+   72,
+   180
+  ],
+  "#mOut": [
+   603,
+   421,
+   72,
+   180
+  ],
+  "#ledT": [
+   87,
+   78,
+   18,
+   18
+  ],
+  "#ledE": [
+   733,
+   78,
+   18,
+   18
+  ],
+  "#ordchip": [
+   529,
+   141,
+   146,
+   24
+  ],
+  "#ordhint": [
+   545.1,
+   171,
+   113.8,
+   24
+  ],
+  "#tv": [
+   591.4,
+   386,
+   21.2,
+   13
+  ],
+  "#tn": [
+   602,
+   401,
+   0,
+   12
+  ],
+  "#msbox": [
+   530,
+   225,
+   144,
+   66
+  ],
+  "#turbo": [
+   565,
+   304,
+   74,
+   109
+  ],
+  "#logo": [
+   48,
+   11,
+   42,
+   42
+  ],
+  "#pprev": [
+   560.4,
+   19,
+   26,
+   26
+  ],
+  "#pnext": [
+   780.4,
+   19,
+   26,
+   26
+  ],
+  "#pname": [
+   598.4,
+   19,
+   170,
+   26
+  ],
+  ".cheek.l": [
+   0,
+   0,
+   34,
+   720
+  ],
+  ".cheek.r": [
+   1170,
+   0,
+   34,
+   720
+  ],
+  "grip0": [
+   59,
+   74,
+   20,
+   26
+  ],
+  "grip1": [
+   705,
+   74,
+   20,
+   26
+  ],
+  "led_b1": [
+   723.9,
+   322.5,
+   11,
+   11
+  ],
+  "led_b2": [
+   797.9,
+   322.5,
+   11,
+   11
+  ],
+  "led_b3": [
+   871.9,
+   322.5,
+   11,
+   11
+  ],
+  "led_c1": [
+   945.9,
+   322.5,
+   11,
+   11
+  ],
+  "led_c2": [
+   1019.9,
+   322.5,
+   11,
+   11
+  ],
+  "led_c3": [
+   1093.9,
+   322.5,
+   11,
+   11
+  ],
+  "pick_b1": [
+   738.9,
+   321,
+   17.3,
+   14
+  ],
+  "pick_b2": [
+   812.9,
+   321,
+   17.3,
+   14
+  ],
+  "pick_b3": [
+   886.9,
+   321,
+   17.3,
+   14
+  ],
+  "pick_c1": [
+   960.9,
+   321,
+   17.3,
+   14
+  ],
+  "pick_c2": [
+   1034.9,
+   321,
+   17.3,
+   14
+  ],
+  "pick_c3": [
+   1108.9,
+   321,
+   17.3,
+   14
+  ],
+  "tube_P": [
+   93,
+   109,
+   74,
+   96
+  ],
+  "tube_T": [
+   242,
+   109,
+   74,
+   96
+  ],
+  "tube_S": [
+   391,
+   109,
+   74,
+   96
+  ],
+  "foot": [
+   48,
+   694,
+   1108,
+   20
+  ]
+ },
+ "texts": [
+  {
+   "t": "\u2039",
+   "r": [
+    560.4,
+    19,
+    26,
+    26
+   ],
+   "cls": "hb sq"
+  },
+  {
+   "t": "\u203a",
+   "r": [
+    780.4,
+    19,
+    26,
+    26
+   ],
+   "cls": "hb sq"
+  },
+  {
+   "t": "SAVE",
+   "r": [
+    818.4,
+    19,
+    56.7,
+    26
+   ],
+   "cls": "hb"
+  },
+  {
+   "t": "GUIDE",
+   "r": [
+    887,
+    19,
+    63.6,
+    26
+   ],
+   "cls": "hb"
+  },
+  {
+   "t": "SETTINGS",
+   "r": [
+    962.6,
+    19,
+    87.8,
+    26
+   ],
+   "cls": "hb"
+  },
+  {
+   "t": "100%",
+   "r": [
+    1062.4,
+    19,
+    55.6,
+    26
+   ],
+   "cls": "hb"
+  },
+  {
+   "t": "i",
+   "r": [
+    1130,
+    19,
+    26,
+    26
+   ],
+   "cls": "hb sq"
+  },
+  {
+   "t": "BLACK CATSTUDIO 87",
+   "r": [
+    102,
+    10.5,
+    173.1,
+    43
+   ],
+   "cls": "DIV.ttl"
+  },
+  {
+   "t": "TUBE",
+   "r": [
+    113,
+    74,
+    70.5,
+    26
+   ],
+   "cls": "H2."
+  },
+  {
+   "t": "2 gain tubes + parallel 12AX7",
+   "r": [
+    195.5,
+    80.5,
+    192.1,
+    13
+   ],
+   "cls": "SPAN.sub"
+  },
+  {
+   "t": "STAGE 1",
+   "r": [
+    448.4,
+    80,
+    50.6,
+    14
+   ],
+   "cls": "SPAN.stg"
+  },
+  {
+   "t": "EQ",
+   "r": [
+    759,
+    74,
+    37.1,
+    26
+   ],
+   "cls": "H2."
+  },
+  {
+   "t": "3 tube boosts, 3 clean cuts",
+   "r": [
+    808.1,
+    80.5,
+    178.8,
+    13
+   ],
+   "cls": "SPAN.sub"
+  },
+  {
+   "t": "STAGE 2",
+   "r": [
+    1094.4,
+    80,
+    50.6,
+    14
+   ],
+   "cls": "SPAN.stg"
+  },
+  {
+   "t": "ODD \u00b7 BITE",
+   "r": [
+    97.9,
+    205,
+    64.2,
+    11
+   ],
+   "cls": "tg"
+  },
+  {
+   "t": "EVEN \u00b7 WARM",
+   "r": [
+    243.7,
+    205,
+    70.6,
+    11
+   ],
+   "cls": "tg"
+  },
+  {
+   "t": "12AX7 \u00b7 GRIT",
+   "r": [
+    389.5,
+    205,
+    77,
+    11
+   ],
+   "cls": "tg"
+  }
+ ]
+}
