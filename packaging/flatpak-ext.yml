@@ -9,7 +9,7 @@ build-extension: true
 separate-locales: false
 appstream-compose: false
 build-options:
-  prefix: /app/extensions/Plugins.BlackCat
+  prefix: /app/extensions/Plugins/BlackCat
 modules:
   - name: BlackCat
     buildsystem: simple
@@ -18,8 +18,8 @@ modules:
     build-commands:
       - cmake -S . -B _b -G Ninja -DCMAKE_BUILD_TYPE=Release
       - cmake --build _b --parallel 2 --target BlackCat_VST3
-      - mkdir -p /app/extensions/Plugins.BlackCat/vst3
-      - cp -r "$(find _b -type d -name '*.vst3' | head -1)" /app/extensions/Plugins.BlackCat/vst3/
+      - mkdir -p /app/extensions/Plugins/BlackCat/vst3
+      - cp -r "$(find _b -type d -name '*.vst3' | head -1)" /app/extensions/Plugins/BlackCat/vst3/
     sources:
       - type: dir
         path: .
