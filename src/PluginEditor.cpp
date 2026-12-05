@@ -3,24 +3,19 @@ using namespace bc::ui;
 namespace L = bc::layout;
 using juce::Graphics; using juce::String; using juce::Colour; using juce::Rectangle; using juce::Justification;
 
-static const char* kVersion = "1.0.0";
+static const char* kVersion = "1.0.1";
 
 // ====================================================================== wood and window
 static void paintWood (Graphics& g, Rectangle<float> r, bool left)
 {
-    juce::ColourGradient base (Colour (0xff3d2210), r.getX(), 0, Colour (0xff3d2210), r.getRight(), 0, false);
-    base.addColour (0.35, Colour (0xff5a3419)); base.addColour (0.65, Colour (0xff5a3419));
-    g.setGradientFill (base); g.fillRect (r);
-    for (float x = r.getX(); x < r.getRight(); x += 14.f)
-    { g.setColour (Colour::fromFloatRGBA (0.24f, 0.133f, 0.063f, 0.55f)); g.fillRect (x, r.getY(), 1.f, r.getHeight());
-      g.setColour (Colour::fromFloatRGBA (0.48f, 0.29f, 0.149f, 0.40f)); g.fillRect (x + 7.f, r.getY(), 2.f, r.getHeight()); }
-    for (float x = r.getX(); x < r.getRight(); x += 19.f)
-    { g.setColour (Colour::fromFloatRGBA (0, 0, 0, 0.18f)); g.fillRect (x, r.getY(), 1.f, r.getHeight());
-      g.setColour (Colour::fromFloatRGBA (0.48f, 0.29f, 0.149f, 0.25f)); g.fillRect (x + 11.f, r.getY(), 1.f, r.getHeight()); }
-    const float sx = left ? r.getRight() - 6.f : r.getX();
-    juce::ColourGradient sh (Colours::black.withAlpha (left ? 0.f : 0.5f), sx, 0, Colours::black.withAlpha (left ? 0.5f : 0.f), sx + 6.f, 0, false);
-    g.setGradientFill (sh); g.fillRect (sx, r.getY(), 6.f, r.getHeight());
-    g.setColour (Colours::black); g.drawRect (r, 1.f);
+    // The walnut wood from cat-ui (Pawphet-800 look): one JPEG per side, stretched to the cheek, thin black edge.
+    // Files in assets/wood are copied from cat-ui by tools/sync_wood.sh.
+    static const Image imgL = juce::ImageFileFormat::loadFrom (BinaryData::woodleft_jpg, (size_t) BinaryData::woodleft_jpgSize);
+    static const Image imgR = juce::ImageFileFormat::loadFrom (BinaryData::woodright_jpg, (size_t) BinaryData::woodright_jpgSize);
+    const Image& img = left ? imgL : imgR;
+    if (img.isValid()) g.drawImage (img, r, juce::RectanglePlacement::stretchToFit);
+    else { g.setColour (Colour (0xff5a3419)); g.fillRect (r); }
+    g.setColour (Colours::black.withAlpha (0.6f)); g.drawRect (r, 1.f);
 }
 
 void BlackCatEditor::Content::paint (Graphics& g)
@@ -33,8 +28,6 @@ void BlackCatEditor::Content::paint (Graphics& g)
     drawText (g, "BLACK CAT", { L::title.x, L::title.y, L::title.w, 26.f }, fCond (26.f, 0.1f), t.acc, Justification::centredLeft);
     drawText (g, "STUDIO 87", { L::title.x, L::title.y + 28.f, L::title.w, 14.f }, fCond (11.f, 0.18f), t.dim, Justification::centredLeft);
     paintWood (g, rf (L::cheekL), true); paintWood (g, rf (L::cheekR), false);
-    drawText (g, String::fromUTF8 ("Studio 87 \xC2\xB7 Black Cat v") + String (kVersion), { L::foot.x, L::foot.y, 500, L::foot.h }, fMonoL (11.f), t.dim, Justification::centredLeft);
-    drawText (g, String (juce::roundToInt (ed.scale * L::WinW)) + String::fromUTF8 (" \xC3\x97 ") + String (juce::roundToInt (ed.scale * L::WinH)), { L::foot.x + L::foot.w - 200, L::foot.y, 200, L::foot.h }, fMonoL (11.f), t.dim, Justification::centredRight);
 }
 void BlackCatEditor::Content::mouseDoubleClick (const juce::MouseEvent& e)
 {

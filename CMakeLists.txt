@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(BlackCat VERSION 1.0.0 LANGUAGES C CXX)
+project(BlackCat VERSION 1.0.1 LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -18,7 +18,7 @@ if(BLACKCAT_BUILD_PLUGIN)
   juce_add_binary_data(BlackCatAssets SOURCES
     assets/fonts/BarlowCondensed-Bold.ttf assets/fonts/BarlowCondensed-Medium.ttf
     assets/fonts/JetBrainsMono-Bold.ttf assets/fonts/JetBrainsMono-Medium.ttf
-    logo/black-cat-logo.svg)
+    logo/black-cat-logo.svg assets/wood/wood-left.jpg assets/wood/wood-right.jpg)
 
   juce_add_plugin(BlackCat
     COMPANY_NAME "Studio 87"

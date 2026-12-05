@@ -48,7 +48,7 @@ named('turboVerdict', '#tv', 'mid'); named('turboNotch', '#tn', 'mid'); named('m
 for i, b in enumerate(['b1', 'b2', 'b3', 'c1', 'c2', 'c3']):
     named('led_' + b, 'led_' + b, 'eq'); named('pick_' + b, 'pick_' + b, 'eq')
 for t in 'PTS': named('tube_' + t, 'tube_' + t, 'tube')
-out.append('inline constexpr R logo = %s, prev = %s, next = %s, name = %s, cheekL = %s, cheekR = %s, foot = %s;' % (R(M['#logo']), R(M['#pprev']), R(M['#pnext']), R(M['#pname']), R(M['.cheek.l']), R(M['.cheek.r']), R(M['foot'])))
+out.append('inline constexpr R logo = %s, prev = %s, next = %s, name = %s, cheekL = %s, cheekR = %s;' % (R(M['#logo']), R(M['#pprev']), R(M['#pnext']), R(M['#pname']), R(M['.cheek.l']), R(M['.cheek.r'])))
 bt = {t['t']: t['r'] for t in d['texts'] if t['cls'].startswith('hb')}
 out.append('inline constexpr R btnSave = %s, btnGuide = %s, btnSettings = %s, btnZoom = %s, btnInfo = %s;' % tuple(R(bt[k]) for k in ['SAVE', 'GUIDE', 'SETTINGS', '100%', 'i']))
 ttl = [t for t in d['texts'] if t['cls'] == 'DIV.ttl'][0]['r']

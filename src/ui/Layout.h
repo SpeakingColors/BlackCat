@@ -6,7 +6,7 @@ enum Cont { Tube = 0, Mid = 1, Eq = 2, Win = 3 };
 struct KnobL { const char* key; Cont c; R wrap, dial, lb, rd; const char* label; const char* tip; };
 struct SegL { const char* key; Cont c; R r; const char* labels; const char* tip; };
 struct CapL { const char* t; Cont c; R r; };
-constexpr int WinW = 1204, WinH = 720;
+constexpr int WinW = 1204, WinH = 696;
 inline constexpr R modTube = {48,62,462,624}, modMid = {522,62,160,624}, modEq = {694,62,462,624};
 inline constexpr KnobL knobs[] = {
   {"pent", Tube, {45,154,74,80}, {56,167,52,52}, {55.1,154,53.8,11}, {72.1,221,19.9,13}, R"BC(PENTODE)BC", R"BC(Pentode stage: odd harmonics, tight bite and edge. Turn up for aggression)BC"},
@@ -91,7 +91,7 @@ inline constexpr R pick_c3 = {414.9,259,17.3,14};
 inline constexpr R tube_P = {45,47,74,96};
 inline constexpr R tube_T = {194,47,74,96};
 inline constexpr R tube_S = {343,47,74,96};
-inline constexpr R logo = {48,11,42,42}, prev = {560.4,19,26,26}, next = {780.4,19,26,26}, name = {598.4,19,170,26}, cheekL = {0,0,34,720}, cheekR = {1170,0,34,720}, foot = {48,694,1108,20};
+inline constexpr R logo = {48,11,42,42}, prev = {560.4,19,26,26}, next = {780.4,19,26,26}, name = {598.4,19,170,26}, cheekL = {0,0,34,696}, cheekR = {1170,0,34,696};
 inline constexpr R btnSave = {818.4,19,56.7,26}, btnGuide = {887,19,63.6,26}, btnSettings = {962.6,19,87.8,26}, btnZoom = {1062.4,19,55.6,26}, btnInfo = {1130,19,26,26};
 inline constexpr R title = {102,10.5,173.1,43};
 inline constexpr R tubeH2 = {65,12,70.5,26};

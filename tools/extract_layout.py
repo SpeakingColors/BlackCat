@@ -16,7 +16,6 @@ JS = r"""
  document.querySelectorAll('[data-led]').forEach(e=>out.misc['led_'+e.dataset.led]=R(e));
  document.querySelectorAll('[data-pick]').forEach(e=>out.misc['pick_'+e.dataset.pick]=R(e));
  document.querySelectorAll('svg[data-tube]').forEach(e=>out.misc['tube_'+e.dataset.tube]=R(e));
- const f=document.querySelector('#foot, .foot, footer'); if(f) out.misc.foot=R(f);
  return out;
 }
 """

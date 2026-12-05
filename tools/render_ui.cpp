@@ -23,7 +23,7 @@ int main (int argc, char** argv)
     }
     proc.apvts.state.setProperty ("look", look, nullptr);
     std::unique_ptr<juce::AudioProcessorEditor> ed (proc.createEditor());
-    ed->setBounds (0, 0, 1204, 720);
+    ed->setBounds (0, 0, 1204, 696);
     for (int i = 0; i < 3; ++i) { juce::MessageManager::getInstance()->runDispatchLoopUntil (30); }
     if (std::getenv ("BC_HIT"))
     {
