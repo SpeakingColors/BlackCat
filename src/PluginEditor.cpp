@@ -3,7 +3,7 @@ using namespace bc::ui;
 namespace L = bc::layout;
 using juce::Graphics; using juce::String; using juce::Colour; using juce::Rectangle; using juce::Justification;
 
-static const char* kVersion = "1.0.1";
+static const char* kVersion = "1.0.2";
 
 // ====================================================================== wood and window
 static void paintWood (Graphics& g, Rectangle<float> r, bool left)
