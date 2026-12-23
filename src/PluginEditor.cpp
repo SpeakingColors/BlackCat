@@ -1,4 +1,5 @@
 #include "PluginEditor.h"
+#include "ui/Studio87Link.h"
 using namespace bc::ui;
 namespace L = bc::layout;
 using juce::Graphics; using juce::String; using juce::Colour; using juce::Rectangle; using juce::Justification;
@@ -143,7 +144,7 @@ void Overlay::paint (Graphics& g)
     {
         title = "ABOUT AND SUPPORT";
         for (int i = 0; i < 6; ++i) { String p = String::fromUTF8 (bc::text::about[i]); if (i == 1) p = "Version " + String (kVersion); ab.push_back ({ String(), p }); }
-        H = 18.f + 30.f + paragraphs (nullptr, { 0, 0, W - 44.f, 0 }, ab, false, ctx) + 22.f;
+        H = 18.f + 30.f + paragraphs (nullptr, { 0, 0, W - 44.f, 0 }, ab, false, ctx) + 36.f + (noUpdater ? 42.f : 0.f) + 22.f;
     }
     const float Y = jmax (10.f, (L::WinH - H) / 2);
     box = { X, Y, W, H };
@@ -163,7 +164,14 @@ void Overlay::paint (Graphics& g)
     }
     else if (page == About)
     {
-        paragraphs (&g, { X + 22, cy, W - 44.f, 0 }, ab, false, ctx);
+        const float by = cy + paragraphs (&g, { X + 22, cy, W - 44.f, 0 }, ab, false, ctx) + 10.f;
+        updBtn = { X + 22, by, 190, 26 }; gitBtn = { X + 220, by, 116, 26 };
+        for (auto* b : { &updBtn, &gitBtn })
+        {
+            g.setColour (t.pnl); g.fillRoundedRectangle (*b, 4.f); g.setColour (t.edge); g.drawRoundedRectangle (b->reduced (0.5f), 4.f, 1.f);
+            drawText (g, b == &updBtn ? studio87link::buttonText() : studio87link::githubButtonText(), *b, fCond (12.f, 0.06f), t.txt);
+        }
+        if (noUpdater) paragraphs (&g, { X + 22, by + 32.f, W - 44.f, 0 }, { { String(), studio87link::fallbackNote() } }, false, ctx);
     }
     else
     {
@@ -204,7 +212,18 @@ void Overlay::mouseDown (const juce::MouseEvent& e)
         if (powBtn.contains (p)) { settingCb (p.x < powBtn.getCentreX() ? 20 : 21); repaint(); return; }
         for (int i = 0; i < 3; ++i) if (lookBtn[i].contains (p)) { settingCb (30 + i); repaint(); return; }
     }
-    if (closeBtn.contains (p) || ! box.contains (p)) { if (closeCb) closeCb(); }
+    if (page == About)
+    {
+        if (updBtn.contains (p)) { noUpdater = ! studio87link::openUpdater ("BlackCat", false); repaint(); return; }   // no handler: the GitHub page opened, the note is drawn below
+        if (gitBtn.contains (p)) { studio87link::openGitHub ("BlackCat"); return; }
+    }
+    if (closeBtn.contains (p) || ! box.contains (p)) { noUpdater = false; if (closeCb) closeCb(); }
+}
+String Overlay::getTooltip()
+{
+    const auto p = getMouseXYRelative().toFloat();
+    if (page != About || ! ctx.tips) return {};
+    return updBtn.contains (p) ? studio87link::tipText() : gitBtn.contains (p) ? studio87link::githubTipText() : "";
 }
 
 // ====================================================================== preset popup

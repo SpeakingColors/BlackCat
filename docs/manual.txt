@@ -24,6 +24,12 @@ Black Cat is free and open source (AGPL-3.0-or-later). It collects nothing and m
 - Mono check: with Stereo Turbo above about 3 ms, listen in mono. Above about 7 ms the verdict warns of a phase risk.
 - All numbers here are starting points that were set from measurements, not tuned by ear. Trust your ears and adjust.
 
+# About and updates
+- The i button (About and support) has two buttons for updates and the source code.
+- Open Studio 87 Gear Updater: opens Studio 87 Gear Updater to check this plugin for updates. Nothing is sent anywhere. If it is not installed, the GitHub page opens instead and a one-line note tells you so.
+- Open on GitHub: opens this plugin's home page on GitHub in your browser. Nothing is sent by the plugin.
+- Get Studio 87 Gear Updater from github.com/SpeakingColors/gearupdater/releases.
+
 # Under the hood
 - Oversampling: the Tube module runs at 4x at 44.1 and 48 kHz, 2x at 96 kHz and 1x at 192 kHz. The EQ runs at 2x up to 96 kHz. The filters are linear phase half-band filters, so the latency is a whole number of samples.
 - Latency: 72 samples at 44.1 and 48 kHz, 66 samples at 96 kHz and 0 at 192 kHz, reported to the host so it can compensate. Measured with the offline test suite.

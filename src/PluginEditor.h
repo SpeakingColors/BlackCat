@@ -30,7 +30,7 @@ public:
     juce::Rectangle<float> turboRect;
 };
 
-class Overlay : public juce::Component
+class Overlay : public juce::Component, public juce::TooltipClient
 {
 public:
     enum Page { None, Guide, Settings, About };
@@ -38,7 +38,8 @@ public:
     void paint (juce::Graphics&) override;
     void mouseDown (const juce::MouseEvent&) override;
     Page page = None; std::function<void()> closeCb; std::function<void (int)> settingCb; bc::ui::Ctx& ctx;
-    juce::Rectangle<float> box, closeBtn, tipsBtn, powBtn, lookBtn[3];
+    juce::String getTooltip() override;
+    juce::Rectangle<float> box, closeBtn, tipsBtn, powBtn, lookBtn[3], updBtn, gitBtn; bool noUpdater = false;
 };
 
 class PresetPop : public juce::Component

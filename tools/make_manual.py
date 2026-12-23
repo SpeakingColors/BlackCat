@@ -48,6 +48,7 @@ for p in ['tube', 'mid', 'eq']:
     else: story += [Spacer(1, 6), t]
 story.append(PageBreak())
 story.append(Paragraph('Presets', H2)); story.append(Paragraph('Factory presets: ' + ', '.join(T['presets']) + '. Save your own with SAVE or the preset name. Keys: [ and ] change preset. Presets can be copied as text and imported again.', B))
+story.append(Paragraph('About and updates', H2)); story += [Paragraph('&bull; ' + esc(t), B) for t in bullets('About and updates')]
 story.append(Paragraph('Under the hood', H2)); story += [Paragraph('&bull; ' + esc(t), B) for t in bullets('Under the hood')]
 story.append(Paragraph('Install', H2)); story += [Paragraph(esc(p), B) for p in para('Install')]
 doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=16 * mm, title='Black Cat manual', author='Studio 87')
