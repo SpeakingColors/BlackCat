@@ -26,7 +26,7 @@ JUCE 8.0.16 is fetched by CMake. DSP tests (no JUCE needed): `sh tests/run.sh`.
 
 ## Status
 
-First release. The DSP is measured offline (aliasing, level match, latency, clicks, M/S, tests with sanitizers) but has not been tuned by ear on real material yet, and the installers are not yet tested on real Macs or in real Flatpak DAWs. See [ROADMAP.md](ROADMAP.md).
+The DSP is measured offline (aliasing, level match, latency, clicks, M/S, tests with sanitizers) but has not been tuned by ear on real material yet, and the installers are not yet tested on real Macs or in real Flatpak DAWs. See [ROADMAP.md](ROADMAP.md).
 
 ## Support
 
